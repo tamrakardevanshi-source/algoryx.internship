@@ -2,6 +2,9 @@ import Sidebar from "../components/Sidebar";
 import Navbar from "../components/Navbar";
 import DashboardCard from "../components/DashboardCard";
 import { DashboardItems } from "../data/dashboardCardData";
+import OrdersTable from "../components/OrdersTable";
+import NotificationCard from "../components/NotificationCard";
+import ProfileCard from "../components/ProfileCard";
 function DashboardLayout() {
   return (
     <div className="flex min-h-screen">
@@ -24,6 +27,11 @@ function DashboardLayout() {
     />
      ))}
     </div>
+           <OrdersTable />
+     <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 mt-6">
+       <NotificationCard />
+       <ProfileCard />
+  </div>
         </main>
       </div>
     </div>

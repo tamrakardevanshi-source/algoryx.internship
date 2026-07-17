@@ -1,4 +1,3 @@
-// import { DashboardItems } from "../data/dashboardCardData";
 function DashboardCard({ title, value, change, icon: Icon }) {
   return (
     <div className="bg-white rounded-xl shadow-md p-6

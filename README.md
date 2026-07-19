@@ -41,7 +41,7 @@ A modern and responsive Admin Dashboard built with **React**, **Vite**, and **Ta
 
 ### Dashboard Overview
 
-![Dashboard Overview](./screenshots/dashboard-overview.png)
+![Dashboard Overview](./screenshots/Dashboard-overview.png)
 
 ### Orders Table
 
@@ -49,7 +49,7 @@ A modern and responsive Admin Dashboard built with **React**, **Vite**, and **Ta
 
 ### Mobile View
 
-![Mobile View](./screenshots/mobile-view.png)
+![Mobile View](./screenshots/Mobile-view.png)
 
 ---
 

@@ -2,7 +2,7 @@ import {
   FaUsers,
   FaCartShopping,
   FaFolderOpen,
-  FaMoneyBillTrendUp,
+   FaWallet,
 } from "react-icons/fa6";
 
 export const DashboardItems = [
@@ -18,7 +18,7 @@ export const DashboardItems = [
     title: "Revenue",
     value: "₹52,000",
     change: "+8%",
-    icon: FaMoneyBillTrendUp,
+    icon: FaWallet,
   },
   {
     id: 3,

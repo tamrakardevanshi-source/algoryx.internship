@@ -1,11 +1,11 @@
 import orders from "../data/ordersData";
 import { useState } from "react";
 const OrdersTable = () => {
-  // for filtering status
+ 
   const [filter, setFilter] = useState("All");
-  // for searh bar 
+ 
   const [search, setSearch] = useState("");
-  // change state for both the search bar and filter 
+   
   const filteredOrders = orders.filter((order) => {
   const matchesFilter =
     filter === "All" || order.status === filter;
@@ -18,7 +18,7 @@ const OrdersTable = () => {
     return (
     <div className="bg-white rounded-xl shadow-md p-4 md:p-6 mt-6">
       <h2 className="text-xl font-semibold mb-4">Recent Orders</h2>
-        {/* Filter Buttons */}
+      
   <div className="flex flex-wrap gap-3 mb-4">
     <button
       onClick={() => setFilter("All")}
@@ -64,7 +64,7 @@ const OrdersTable = () => {
       Cancelled
     </button>
   </div>
-        {/* search bar input  */}
+       
         <input
      type="text"
      placeholder="🔍 Search customer..."

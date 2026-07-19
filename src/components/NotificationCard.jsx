@@ -9,7 +9,7 @@ function NotificationCard() {
   {notifications.map((item) => (
     <div
   key={item.id}
-  className="flex items-start gap-3 border-b last:border-b-0 pb-3 rounded-lg hover:bg-gray-50 transition-colors duration-200 px-2 py-2"
+  className="flex items-start gap-3 border-b border-gray-100 last:border-b-0 pb-3 rounded-lg hover:bg-gray-50 transition-colors duration-200 px-2 py-2"
 >
       <span
         

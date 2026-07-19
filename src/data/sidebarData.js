@@ -1,10 +1,8 @@
 import {
   FaHome,
-  FaUsers,
   FaShoppingCart,
-  FaFolderOpen,
-  FaChartBar,
-  FaCog,
+  FaBell,
+  FaUser,
 } from "react-icons/fa";
 
 export const sidebarItems = [
@@ -16,32 +14,20 @@ export const sidebarItems = [
   },
   {
     id: 2,
-    title: "Users",
-    icon: FaUsers,
-    active: false,
-  },
-  {
-    id: 3,
     title: "Orders",
     icon: FaShoppingCart,
     active: false,
   },
   {
+    id: 3,
+    title: "Notifications",
+    icon: FaBell,
+    active: false,
+  },
+  {
     id: 4,
-    title: "Projects",
-    icon: FaFolderOpen,
-    active: false,
-  },
-  {
-    id: 5,
-    title: "Analytics",
-    icon: FaChartBar,
-    active: false,
-  },
-  {
-    id: 6,
-    title: "Settings",
-    icon: FaCog,
+    title: "Profile",
+    icon: FaUser,
     active: false,
   },
 ];

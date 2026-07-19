@@ -1,9 +1,7 @@
 import { sidebarItems } from "../data/sidebarData";
 function Sidebar({ isOpen , setIsOpen}) {
   return (
-    // <aside className="w-64 min-h-screen bg-slate-900 text-white flex flex-col">
-      // <aside className="hidden md:flex md:w-64 min-h-screen bg-slate-900 text-white flex-col">
-      <aside
+     <aside
   className={`
     fixed top-0 left-0 z-50
     w-56 md:w-64 min-h-screen
@@ -14,7 +12,6 @@ function Sidebar({ isOpen , setIsOpen}) {
     md:translate-x-0 md:static
   `}
 >
-      {/* Logo */}
       <div className="p-6 border-b border-slate-700">
         <h1 className="text-2xl font-bold">
           Admin Panel
@@ -27,7 +24,7 @@ function Sidebar({ isOpen , setIsOpen}) {
   </button>
       </div>
 
-      {/* Navigation */}
+     
       <nav className="flex-1 p-4">
 
         <ul className="space-y-2">
@@ -35,20 +32,24 @@ function Sidebar({ isOpen , setIsOpen}) {
         const Icon = item.icon;
 
         return (
-      <li
-        key={item.id}
-        className="flex items-center gap-3 p-3 rounded-lg hover:bg-slate-700 cursor-pointer transition"
-      >
-        <Icon size={20} />
-        <span>{item.title}</span>
-      </li>
+     <li
+  key={item.id}
+  className={`flex items-center gap-3 p-3 rounded-lg cursor-pointer transition ${
+    item.active
+      ? "bg-blue-600 text-white"
+      : "hover:bg-slate-700 text-gray-300"
+  }`}
+>
+  <Icon size={20} />
+  <span>{item.title}</span>
+</li>
     );
   })}
 </ul>
 
       </nav>
 
-      {/* Bottom Profile */}
+      
 
       <div className="border-t border-slate-700 p-4">
         <p className="font-semibold">
